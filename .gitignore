@@ -1,0 +1,28 @@
+# Gowin generated implementation and IDE session state
+**/impl/
+*.gprj.user
+*.gws
+*.bak
+*.tmp
+
+# Local backups and programming artifacts
+/backups/
+/build/
+/local_build.log
+*.fs
+*.bin
+*.binx
+*.vg
+*.db
+*.sdf
+*.vcd
+*.fst
+
+# Local-only consolidation records and generated logs
+/reports/*
+!/reports/implementation/
+!/reports/hardware/
+!/reports/source_sha256.csv
+__pycache__/
+.DS_Store
+Thumbs.db

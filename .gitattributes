@@ -1,0 +1,16 @@
+* text=auto
+*.v text eol=lf
+*.vh text eol=lf
+*.tcl text eol=lf
+*.cst text eol=lf
+*.sdc text eol=lf
+*.gprj text eol=lf
+*.md text eol=lf
+
+# Keep reference sources and tool reports separate in GitHub language statistics.
+reference/** linguist-vendored=true
+reports/** linguist-generated=true
+rtl/gowin_clkdiv/** linguist-generated=true
+rtl/gowin_rpll/** linguist-generated=true
+rtl/hdmi/* linguist-vendored=true
+rtl/hdmi/svo_tcard.v linguist-vendored=false

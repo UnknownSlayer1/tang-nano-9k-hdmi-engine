@@ -1,0 +1,25 @@
+{
+  "tool": "Gowin EDA Education V1.9.11.03",
+  "part": "GW1NR-LV9QN88PC6/I5",
+  "lut": 746,
+  "alu": 197,
+  "flip_flops": 378,
+  "logic_usage": 1039,
+  "logic_capacity": 8640,
+  "pixel_clock_mhz": 25.2,
+  "serializer_clock_mhz": 126,
+  "setup_violated_endpoints": 0,
+  "hold_violated_endpoints": 0,
+  "minimum_reported_slack_ns": {
+    "Setup": 4.468,
+    "Hold": 0.552,
+    "Recovery": 0.241,
+    "Removal": 1.463
+  },
+  "synthesis_warnings": {
+    "EX3045": 5,
+    "EX3791": 21
+  },
+  "pnr_warnings": 0,
+  "source": "Preserved Gowin reports in this directory; paths replaced with [PROJECT_ROOT]"
+}

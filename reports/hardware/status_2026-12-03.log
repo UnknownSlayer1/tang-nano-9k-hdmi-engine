@@ -1,0 +1,7 @@
+ Target Cable: USB Debugger A/0/None/null@2.5MHz
+ Target Device: GW1NR-9C(0x1100481B)
+ Operation "Read Status Register" for device#1...
+ Status Code is: 0x0003F020
+ Finished.
+ Cost 0.09 second(s)
+  

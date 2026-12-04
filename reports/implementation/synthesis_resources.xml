@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" T_Register="378(0)" T_Alu="164(0)" T_Lut="749(0)" T_Ssram="16(0)">
+ <SubModule name="u_pll"/>
+ <SubModule name="u_div_5"/>
+ <SubModule name="u_Reset_Sync" Register="4" Alu="4" Lut="2" T_Register="4(4)" T_Alu="4(4)" T_Lut="2(2)"/>
+ <SubModule name="svo_hdmi_inst" Register="10" Lut="4" T_Register="374(10)" T_Alu="160(0)" T_Lut="747(4)" T_Ssram="16(0)">
+  <SubModule name="svo_tcard" Register="29" Alu="24" Lut="79" T_Register="58(29)" T_Alu="49(24)" T_Lut="123(79)">
+   <SubModule name="game" Register="29" Alu="25" Lut="44" T_Register="29(29)" T_Alu="25(25)" T_Lut="44(44)"/>
+  </SubModule>
+  <SubModule name="svo_term" Register="43" Lut="54" T_Register="43(43)" T_Lut="54(54)"/>
+  <SubModule name="svo_overlay" Lut="3" T_Register="60(0)" T_Lut="36(3)">
+   <SubModule name="svo_buf_in" Register="9" Lut="1" T_Register="27(9)" T_Lut="14(1)">
+    <SubModule name="svo_axis_pipe" Register="18" Lut="13" T_Register="18(18)" T_Lut="13(13)"/>
+   </SubModule>
+   <SubModule name="svo_buf_over" Register="2" Lut="1" T_Register="6(2)" T_Lut="6(1)">
+    <SubModule name="svo_axis_pipe" Register="4" Lut="5" T_Register="4(4)" T_Lut="5(5)"/>
+   </SubModule>
+   <SubModule name="svo_buf_out" Register="9" Lut="1" T_Register="27(9)" T_Lut="13(1)">
+    <SubModule name="svo_axis_pipe" Register="18" Lut="12" T_Register="18(18)" T_Lut="12(12)"/>
+   </SubModule>
+  </SubModule>
+  <SubModule name="svo_enc" Register="148" Alu="6" Lut="164" Ssram="7" T_Register="148(148)" T_Alu="6(6)" T_Lut="164(164)" T_Ssram="7(7)"/>
+  <SubModule name="svo_tmds_0" Register="18" Alu="35" Lut="121" Ssram="3" T_Register="18(18)" T_Alu="35(35)" T_Lut="121(121)" T_Ssram="3(3)"/>
+  <SubModule name="svo_tmds_1" Register="18" Alu="35" Lut="120" Ssram="3" T_Register="18(18)" T_Alu="35(35)" T_Lut="120(120)" T_Ssram="3(3)"/>
+  <SubModule name="svo_tmds_2" Register="19" Alu="35" Lut="125" Ssram="3" T_Register="19(19)" T_Alu="35(35)" T_Lut="125(125)" T_Ssram="3(3)"/>
+ </SubModule>
+</Module>
